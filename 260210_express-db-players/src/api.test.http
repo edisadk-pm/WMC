@@ -1,0 +1,11 @@
+### GET all players
+# @name GET /api/players
+GET http://localhost:3000/api/players
+Accept: application/json
+
+
+### GET Players By id
+# @name GET /api/players/:id
+GET http://localhost:3000/api/players/1
+Accept: application/json
+
