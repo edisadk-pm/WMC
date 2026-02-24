@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Erling Haaland",
+    "position": "Sturm",
+    "team": "Manchester City",
+    "goals": 36,
+    "age": 25
+  },
+  {
+    "name": "Jude Bellingham",
+    "position": "Mittelfeld",
+    "team": "Real Madrid",
+    "goals": 23,
+    "age": 22
+  },
+  {
+    "name": "Florian Wirtz",
+    "position": "Mittelfeld",
+    "team": "Bayer Leverkusen",
+    "goals": 18,
+    "age": 22
+  },
+  {
+    "name": "Lamine Yamal",
+    "position": "Flügel",
+    "team": "FC Barcelona",
+    "goals": 12,
+    "age": 18
+  },
+  {
+    "name": "Bukayo Saka",
+    "position": "Flügel",
+    "team": "Arsenal",
+    "goals": 15,
+    "age": 24
+  }
+]
